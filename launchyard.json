@@ -1,0 +1,83 @@
+{
+  "launchyard_version": "0.1.0",
+  "pack": "default",
+  "pack_version": "0.1.0",
+  "spec": {
+    "title": "Arctic Vault",
+    "slug": "arctic-vault",
+    "genre": "workflow",
+    "seed": 587914421,
+    "os_target": "windows",
+    "edition": "python-desktop",
+    "language": "python",
+    "components": {
+      "domain": {
+        "slot": "domain",
+        "id": "task_tracker",
+        "name": "Task Tracker",
+        "desc": "Prioritized actionable items"
+      },
+      "query": {
+        "slot": "query",
+        "id": "fuzzy_search",
+        "name": "Substring Search",
+        "desc": "Case-insensitive keyword lookup"
+      },
+      "storage": {
+        "slot": "storage",
+        "id": "tsv_store",
+        "name": "Tab-Separated Store",
+        "desc": "Compact spreadsheet-friendly local file",
+        "extra": {
+          "file": "items.tsv"
+        }
+      },
+      "style": {
+        "slot": "style",
+        "id": "mono",
+        "name": "Monospace",
+        "desc": "Everything in a typewriter face",
+        "extra": {
+          "font": "ui-monospace, \"SF Mono\", Menlo, Consolas, monospace",
+          "pad": "14px",
+          "radius": "4px",
+          "weight": "500"
+        }
+      },
+      "theme": {
+        "slot": "theme",
+        "id": "paper_warm",
+        "name": "Paper Warm",
+        "desc": "Amber on warm paper",
+        "extra": {
+          "accent": "#B45309",
+          "bg": "#FFFBEB",
+          "danger": "#B91C1C",
+          "text": "#3B2F1E"
+        }
+      }
+    },
+    "params": {
+      "hue_shift": -10,
+      "list_limit": 31,
+      "tag_max": 22,
+      "title_max": 84,
+      "tone_shift": -4
+    },
+    "description": "Arctic Vault is a workflow helper built in Rust that keeps a list of Task Tracker in a Tab-Separated Store file and finds them with Substring Search. It opens in a browser window, also works from the terminal, has no dependencies and is covered by tests."
+  },
+  "fingerprint": "b3e440f36b74f8126a375fd473e16e655c5193faa5228e46d502ddbb493b2b08",
+  "files": [
+    "pyproject.toml",
+    "main.py",
+    "arctic_vault/__init__.py",
+    "arctic_vault/__main__.py",
+    "arctic_vault/store.py",
+    "arctic_vault/ui.py",
+    "tests/test_store.py",
+    "README.md",
+    ".gitignore",
+    ".github/workflows/ci.yml"
+  ],
+  "throwaway": false
+}
